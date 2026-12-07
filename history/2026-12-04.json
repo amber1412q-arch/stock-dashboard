@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T09:21:44+08:00",
+  "updated_at": "2026-12-07T21:18:24+08:00",
   "data_date": "2026-12-04",
   "is_trading_day": true,
   "market_overview": {
@@ -21,35 +21,35 @@
   "commodities": {
     "brent": {
       "name": "布伦特原油",
-      "price": 93.01,
-      "pre_close": 92.93,
-      "change_pct": 0.09,
+      "price": 89.59,
+      "pre_close": 89.59,
+      "change_pct": -0.0,
       "high": 93.5,
-      "low": 91.2
+      "low": 89.46
     },
     "sc": {
       "name": "上海原油SC",
-      "price": 607.3,
-      "pre_close": 588.6,
-      "change_pct": 3.18,
+      "price": 601.5,
+      "pre_close": 595.0,
+      "change_pct": 1.09,
       "high": 607.3,
       "low": 583.1
     },
     "gold_comex": {
       "name": "纽约金(COMEX)",
-      "price": 3819.41,
-      "pre_close": 3816.3,
-      "change_pct": 0.08,
+      "price": 3801.32,
+      "pre_close": 3803.6,
+      "change_pct": -0.06,
       "high": 3847.8,
-      "low": 3778.0
+      "low": 3771.6
     },
     "silver_comex": {
       "name": "纽约银(COMEX)",
-      "price": 46.19,
-      "pre_close": 46.24,
-      "change_pct": -0.12,
+      "price": 45.41,
+      "pre_close": 45.48,
+      "change_pct": -0.14,
       "high": 47.41,
-      "low": 45.66
+      "low": 44.74
     }
   },
   "etfs": [
@@ -58,7 +58,7 @@
       "name": "沪深300ETF",
       "price": 4.063,
       "change_pct": -0.42,
-      "mkt_cap_yi": 2353.87,
+      "mkt_cap_yi": 2424.45,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -67,7 +67,7 @@
       "name": "中证500ETF",
       "price": 6.383,
       "change_pct": -0.96,
-      "mkt_cap_yi": 929.09,
+      "mkt_cap_yi": 923.73,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -85,7 +85,7 @@
       "name": "科创50ETF",
       "price": 1.401,
       "change_pct": -2.84,
-      "mkt_cap_yi": 1459.61,
+      "mkt_cap_yi": 1456.67,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -94,7 +94,7 @@
       "name": "中证红利ETF",
       "price": 1.554,
       "change_pct": 1.17,
-      "mkt_cap_yi": 115.57,
+      "mkt_cap_yi": 114.73,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -103,7 +103,7 @@
       "name": "券商ETF",
       "price": 0.459,
       "change_pct": -0.43,
-      "mkt_cap_yi": 324.0,
+      "mkt_cap_yi": 324.39,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -112,12 +112,20 @@
       "name": "恒生科技ETF",
       "price": 0.438,
       "change_pct": 1.62,
-      "mkt_cap_yi": 393.94,
+      "mkt_cap_yi": 394.37,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     }
   ],
   "northbound": [
+    {
+      "code": "000858",
+      "name": "五 粮 液",
+      "price": 76.84,
+      "change_pct": 3.2,
+      "market_cap": 2982.6,
+      "net_buy": 5.78
+    },
     {
       "code": "600887",
       "name": "伊利股份",
@@ -149,14 +157,6 @@
       "change_pct": -5.81,
       "market_cap": 1437.3,
       "net_buy": 3.87
-    },
-    {
-      "code": "600519",
-      "name": "贵州茅台",
-      "price": 1532.88,
-      "change_pct": 1.31,
-      "market_cap": 19162.2,
-      "net_buy": 3.73
     }
   ],
   "omo": {
@@ -479,81 +479,91 @@
     }
   ],
   "hotmoney": {
-    "date": "2026-12-04",
-    "total_net_yi": 10.02,
+    "date": "2026-12-07",
+    "total_net_yi": 6.85,
     "entries": [
       {
-        "name": "常山北明",
+        "name": "中嘉博创",
         "code": "",
-        "net_buy": 3.04,
-        "ratio_pct": 13.6,
+        "net_buy": 1.7,
+        "ratio_pct": 29.4,
+        "seats": []
+      },
+      {
+        "name": "黑芝麻",
+        "code": "",
+        "net_buy": 1.49,
+        "ratio_pct": 68.1,
         "seats": [
-          "量化打板"
+          "深股通专用"
         ]
       },
       {
-        "name": "东方海洋",
+        "name": "北新建材",
         "code": "",
-        "net_buy": 2.14,
-        "ratio_pct": 57.6,
+        "net_buy": 1.34,
+        "ratio_pct": 37.1,
         "seats": [
-          "章盟主"
+          "深股通专用"
         ]
       },
       {
-        "name": "中船特气",
+        "name": "深圳华强",
         "code": "",
-        "net_buy": 1.86,
-        "ratio_pct": 34.6,
+        "net_buy": 1.17,
+        "ratio_pct": 7.4,
         "seats": [
-          "量化基金",
-          "量化打板",
-          "沪股通专用"
-        ]
-      },
-      {
-        "name": "荣联科技",
-        "code": "",
-        "net_buy": 1.52,
-        "ratio_pct": 29.2,
-        "seats": [
-          "章盟主"
-        ]
-      },
-      {
-        "name": "电科网安",
-        "code": "",
-        "net_buy": 1.46,
-        "ratio_pct": 52.0,
-        "seats": [
+          "温州帮",
           "章盟主",
-          "量化打板"
+          "深股通专用"
+        ]
+      },
+      {
+        "name": "楚天龙",
+        "code": "",
+        "net_buy": 1.15,
+        "ratio_pct": 41.8,
+        "seats": [
+          "深股通专用"
         ]
       }
     ],
     "seats": [
       {
+        "name": "陈小群",
+        "stocks": [
+          {
+            "name": "全筑股份",
+            "net_yi": 0.4
+          },
+          {
+            "name": "中央商场",
+            "net_yi": 0.36
+          }
+        ]
+      },
+      {
         "name": "温州帮",
         "stocks": [
           {
-            "name": "浙江东方",
-            "net_yi": 0.29
+            "name": "深圳华强",
+            "net_yi": 0.53
           },
           {
-            "name": "创意信息",
-            "net_yi": 0.29
+            "name": "古越龙山",
+            "net_yi": 0.17
           },
           {
-            "name": "东信和平",
-            "net_yi": 0.18
+            "name": "邦基科技",
+            "net_yi": 0.12
           },
           {
-            "name": "成都华微",
-            "net_yi": 0.18
+            "name": "家家悦",
+            "net_yi": 0.11
           },
           {
-            "name": "大唐电信",
-            "net_yi": 0.18
+            "name": "匠心家居",
+            "net_yi": 0.09
           }
         ]
       },
@@ -561,24 +571,24 @@
         "name": "章盟主",
         "stocks": [
           {
-            "name": "东方海洋",
-            "net_yi": 0.95
+            "name": "深圳华强",
+            "net_yi": 0.79
           },
           {
-            "name": "中国长城",
-            "net_yi": 0.78
+            "name": "创新医疗",
+            "net_yi": 0.67
           },
           {
-            "name": "旋极信息",
-            "net_yi": 0.44
+            "name": "恒而达",
+            "net_yi": 0.15
           },
           {
-            "name": "创意信息",
-            "net_yi": 0.39
+            "name": "华宝股份",
+            "net_yi": 0.1
           },
           {
-            "name": "电科网安",
-            "net_yi": 0.31
+            "name": "捷荣技术",
+            "net_yi": 0.08
           }
         ]
       },
@@ -586,92 +596,75 @@
         "name": "欢乐海岸",
         "stocks": [
           {
-            "name": "旋极信息",
-            "net_yi": 0.36
+            "name": "东方海洋",
+            "net_yi": -0.41
           }
         ]
       },
       {
-        "name": "量化基金",
+        "name": "深股通专用",
         "stocks": [
           {
-            "name": "华胜天成",
-            "net_yi": 2.45
+            "name": "东方海洋",
+            "net_yi": 1.24
           },
           {
-            "name": "中船特气",
-            "net_yi": 0.75
+            "name": "江南化工",
+            "net_yi": 1.08
           },
           {
-            "name": "钶锐锶",
-            "net_yi": 0.52
+            "name": "北新建材",
+            "net_yi": 0.68
           },
           {
-            "name": "天承科技",
-            "net_yi": 0.35
+            "name": "福晶科技",
+            "net_yi": 0.64
           },
           {
-            "name": "国芯科技",
-            "net_yi": 0.32
+            "name": "证通电子",
+            "net_yi": 0.64
           }
         ]
       },
       {
-        "name": "量化打板",
+        "name": "红岭路",
         "stocks": [
-          {
-            "name": "常山北明",
-            "net_yi": 1.82
-          },
-          {
-            "name": "中国长城",
-            "net_yi": 1.15
-          },
           {
             "name": "电科网安",
-            "net_yi": 1.01
+            "net_yi": 2.52
           },
           {
-            "name": "万向德农",
-            "net_yi": 0.74
+            "name": "红太阳",
+            "net_yi": 0.51
           },
           {
-            "name": "神州信息",
-            "net_yi": 0.61
+            "name": "吉大正元",
+            "net_yi": 0.25
           }
         ]
       },
       {
-        "name": "沪股通专用",
+        "name": "玉兰路",
         "stocks": [
           {
-            "name": "中船特气",
-            "net_yi": 1.62
+            "name": "创意信息",
+            "net_yi": -0.31
           },
           {
-            "name": "华胜天成",
-            "net_yi": 1.19
+            "name": "好当家",
+            "net_yi": -0.4
           },
           {
-            "name": "罗曼股份",
-            "net_yi": 0.22
+            "name": "天圣制药",
+            "net_yi": -0.52
           },
           {
-            "name": "百傲化学",
-            "net_yi": 0.13
+            "name": "新华传媒",
+            "net_yi": -0.69
           },
           {
-            "name": "安德利",
-            "net_yi": 0.09
-          }
-        ]
-      },
-      {
-        "name": "交易猿",
-        "stocks": [
-          {
-            "name": "华胜天成",
-            "net_yi": -2.35
+            "name": "中京电子",
+            "net_yi": -1.16
           }
         ]
       }
