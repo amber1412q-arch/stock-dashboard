@@ -1,29 +1,24 @@
 {
-  "updated_at": "2026-12-10T15:03:04+08:00",
-  "data_date": "2026-12-10",
+  "updated_at": "2026-12-11T00:56:48+08:00",
+  "data_date": "2026-12-11",
   "is_trading_day": true,
   "market_overview": {
-    "total_turnover": 16786.55,
+    "total_turnover": 0.0,
     "prev_turnover": null,
-    "ma5_turnover": 16786.55,
+    "ma5_turnover": null,
     "ma5_ready": false,
-    "advancing": 4671,
-    "declining": 786,
-    "limit_up": 83,
-    "limit_down": 9
+    "advancing": 0,
+    "declining": 0,
+    "limit_up": 0,
+    "limit_down": 0
   },
-  "turnover_history": [
-    [
-      "2026-12-10",
-      16786.55
-    ]
-  ],
+  "turnover_history": [],
   "commodities": {
     "brent": {
       "name": "布伦特原油",
-      "price": 90.73,
-      "pre_close": 90.71,
-      "change_pct": 0.02,
+      "price": 89.5,
+      "pre_close": 89.53,
+      "change_pct": -0.03,
       "high": 90.87,
       "low": 88.95
     },
@@ -37,19 +32,19 @@
     },
     "gold_comex": {
       "name": "纽约金(COMEX)",
-      "price": 3797.22,
-      "pre_close": 3798.7,
-      "change_pct": -0.04,
-      "high": 3867.1,
-      "low": 3776.7
+      "price": 3698.25,
+      "pre_close": 3696.7,
+      "change_pct": 0.04,
+      "high": 3712.6,
+      "low": 3676.4
     },
     "silver_comex": {
       "name": "纽约银(COMEX)",
-      "price": 45.33,
-      "pre_close": 45.35,
-      "change_pct": -0.06,
-      "high": 47.27,
-      "low": 44.98
+      "price": 43.18,
+      "pre_close": 43.15,
+      "change_pct": 0.08,
+      "high": 43.45,
+      "low": 42.77
     }
   },
   "etfs": [
@@ -117,53 +112,12 @@
       "mkt_cap_change_5d": null
     }
   ],
-  "northbound": [
-    {
-      "code": "002371",
-      "name": "北方华创",
-      "price": 553.49,
-      "change_pct": 4.24,
-      "market_cap": 4025.8,
-      "net_buy": 17.77
-    },
-    {
-      "code": "300308",
-      "name": "中际旭创",
-      "price": 413.55,
-      "change_pct": 2.23,
-      "market_cap": 4566.8,
-      "net_buy": 11.59
-    },
-    {
-      "code": "688012",
-      "name": "中微公司",
-      "price": 278.1,
-      "change_pct": 3.97,
-      "market_cap": 2620.2,
-      "net_buy": 7.44
-    },
-    {
-      "code": "688795",
-      "name": "摩尔线程-U",
-      "price": 342.25,
-      "change_pct": 4.34,
-      "market_cap": 827.9,
-      "net_buy": 6.67
-    },
-    {
-      "code": "300502",
-      "name": "新易盛",
-      "price": 183.53,
-      "change_pct": 3.46,
-      "market_cap": 2302.8,
-      "net_buy": 5.91
-    }
-  ],
+  "northbound": [],
   "omo": {
     "matured": 0,
     "new_issue": 2445.0,
     "net": 2445.0,
-    "trade_date": "2026-12-10"
+    "trade_date": "2026-12-11"
   },
   "margin": {
     "balance": 22104.3631,
@@ -242,7 +196,7 @@
   "breakout_stocks": [],
   "delivery_countdown": {
     "next_date": "2026-12-18",
-    "days_left": 8,
+    "days_left": 7,
     "all_dates": [
       "2026-01-16",
       "2026-02-20",
@@ -257,216 +211,24 @@
       "2026-11-20",
       "2026-12-18"
     ],
-    "today": "2026-12-10"
+    "today": "2026-12-11"
   },
   "limit_up_height": {
     "main_board": {
-      "days": 4,
-      "code": "000721",
-      "name": "西安饮食",
-      "change_pct": 10.07
+      "days": 0,
+      "code": "",
+      "name": "",
+      "change_pct": 0
     },
     "chinext_star": {
-      "days": 1,
-      "code": "688651",
-      "name": "盛邦安全",
-      "change_pct": 19.98
+      "days": 0,
+      "code": "",
+      "name": "",
+      "change_pct": 0
     }
   },
-  "top_10day_gainers": [
-    {
-      "code": "688489",
-      "name": "三未信安",
-      "price": 45.09,
-      "today_chg": -2.296858,
-      "turnover": 772840590,
-      "ret_10d": 127.15
-    },
-    {
-      "code": "002268",
-      "name": "电科网安",
-      "price": 23.4,
-      "today_chg": 3.953798,
-      "turnover": 4071704000,
-      "ret_10d": 108.19
-    },
-    {
-      "code": "301316",
-      "name": "慧博云通",
-      "price": 66.2,
-      "today_chg": 12.393888,
-      "turnover": 3995914800,
-      "ret_10d": 105.53
-    },
-    {
-      "code": "603232",
-      "name": "格尔软件",
-      "price": 23.8,
-      "today_chg": 3.030303,
-      "turnover": 1594615800,
-      "ret_10d": 100.34
-    },
-    {
-      "code": "688262",
-      "name": "国芯科技",
-      "price": 35.8,
-      "today_chg": 4.160605,
-      "turnover": 1895539200,
-      "ret_10d": 96.6
-    },
-    {
-      "code": "000555",
-      "name": "神州信息",
-      "price": 15.21,
-      "today_chg": 3.04878,
-      "turnover": 2874980500,
-      "ret_10d": 90.13
-    },
-    {
-      "code": "300984",
-      "name": "金沃股份",
-      "price": 43.6,
-      "today_chg": -2.635105,
-      "turnover": 687515230,
-      "ret_10d": 86.48
-    },
-    {
-      "code": "000158",
-      "name": "常山北明",
-      "price": 25.4,
-      "today_chg": 0.594059,
-      "turnover": 10763468600,
-      "ret_10d": 83.0
-    },
-    {
-      "code": "688636",
-      "name": "智明达",
-      "price": 27.08,
-      "today_chg": 3.437739,
-      "turnover": 818042990,
-      "ret_10d": 79.93
-    },
-    {
-      "code": "688030",
-      "name": "山石网科",
-      "price": 20.17,
-      "today_chg": 7.230197,
-      "turnover": 477619190,
-      "ret_10d": 79.77
-    }
-  ],
-  "chip_concentration": [
-    {
-      "code": "000001",
-      "name": "平安银行",
-      "price": 12.09,
-      "change_pct": 0.082781,
-      "market_cap": 2346.2,
-      "turnover_rate": 0.58,
-      "turnover": 13.58,
-      "concentration_90": 9.81,
-      "holder_date": "2026-09-30"
-    },
-    {
-      "code": "000651",
-      "name": "格力电器",
-      "price": 39.16,
-      "change_pct": 0.461775,
-      "market_cap": 2158.8,
-      "turnover_rate": 1.0,
-      "turnover": 21.54,
-      "concentration_90": 13.79,
-      "holder_date": "2026-09-30"
-    },
-    {
-      "code": "000725",
-      "name": "京东方Ａ",
-      "price": 4.38,
-      "change_pct": 0.689655,
-      "market_cap": 1540.7,
-      "turnover_rate": 1.22,
-      "turnover": 18.76,
-      "concentration_90": 6.48,
-      "holder_date": "2026-09-30"
-    },
-    {
-      "code": "000100",
-      "name": "TCL科技",
-      "price": 4.88,
-      "change_pct": -0.204499,
-      "market_cap": 981.6,
-      "turnover_rate": 1.43,
-      "turnover": 14.06,
-      "concentration_90": 5.74,
-      "holder_date": "2026-09-30"
-    },
-    {
-      "code": "000703",
-      "name": "恒逸石化",
-      "price": 11.07,
-      "change_pct": -0.180343,
-      "market_cap": 452.9,
-      "turnover_rate": 0.8,
-      "turnover": 3.63,
-      "concentration_90": 27.3,
-      "holder_date": "2026-09-30"
-    },
-    {
-      "code": "000559",
-      "name": "万向钱潮",
-      "price": 10.5,
-      "change_pct": 1.05871,
-      "market_cap": 349.3,
-      "turnover_rate": 2.38,
-      "turnover": 8.34,
-      "concentration_90": 5.04,
-      "holder_date": "2026-09-30"
-    },
-    {
-      "code": "000661",
-      "name": "长春高新",
-      "price": 71.81,
-      "change_pct": 1.526933,
-      "market_cap": 283.2,
-      "turnover_rate": 1.5,
-      "turnover": 4.28,
-      "concentration_90": 9.5,
-      "holder_date": "2026-09-30"
-    },
-    {
-      "code": "000400",
-      "name": "许继电气",
-      "price": 26.52,
-      "change_pct": 1.028571,
-      "market_cap": 269.2,
-      "turnover_rate": 1.81,
-      "turnover": 4.86,
-      "concentration_90": 6.54,
-      "holder_date": "2026-09-30"
-    },
-    {
-      "code": "000062",
-      "name": "深圳华强",
-      "price": 24.99,
-      "change_pct": -2.573099,
-      "market_cap": 261.1,
-      "turnover_rate": 11.66,
-      "turnover": 30.72,
-      "concentration_90": 7.29,
-      "holder_date": "2026-11-30"
-    },
-    {
-      "code": "000598",
-      "name": "兴蓉环境",
-      "price": 7.37,
-      "change_pct": 0.545703,
-      "market_cap": 219.9,
-      "turnover_rate": 0.53,
-      "turnover": 1.16,
-      "concentration_90": 7.74,
-      "holder_date": "2026-09-30"
-    }
-  ],
+  "top_10day_gainers": [],
+  "chip_concentration": [],
   "hotmoney": {
     "date": "2026-12-10",
     "total_net_yi": 10.44,
