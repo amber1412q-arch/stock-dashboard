@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T16:03:53+08:00",
+  "updated_at": "2026-12-12T01:05:43+08:00",
   "data_date": "2026-12-11",
-  "is_trading_day": true,
+  "is_trading_day": false,
   "market_overview": {
     "total_turnover": 17247.17,
     "prev_turnover": null,
@@ -21,9 +21,9 @@
   "commodities": {
     "brent": {
       "name": "布伦特原油",
-      "price": 84.86,
-      "pre_close": 84.96,
-      "change_pct": -0.12,
+      "price": 84.43,
+      "pre_close": 84.46,
+      "change_pct": -0.03,
       "high": 89.51,
       "low": 83.74
     },
@@ -37,17 +37,17 @@
     },
     "gold_comex": {
       "name": "纽约金(COMEX)",
-      "price": 3725.21,
-      "pre_close": 3720.7,
-      "change_pct": 0.12,
+      "price": 3754.47,
+      "pre_close": 3753.1,
+      "change_pct": 0.04,
       "high": 3763.1,
       "low": 3662.3
     },
     "silver_comex": {
       "name": "纽约银(COMEX)",
-      "price": 42.98,
-      "pre_close": 43.02,
-      "change_pct": -0.1,
+      "price": 43.94,
+      "pre_close": 43.88,
+      "change_pct": 0.16,
       "high": 44.55,
       "low": 42.51
     }
@@ -160,10 +160,10 @@
     }
   ],
   "omo": {
-    "matured": 0,
-    "new_issue": 2445.0,
-    "net": 2445.0,
-    "trade_date": "2026-12-10"
+    "matured": null,
+    "new_issue": null,
+    "net": null,
+    "trade_date": null
   },
   "margin": {
     "balance": 22187.761,
@@ -176,73 +176,73 @@
     "source": "sw",
     "inflow_top5": [
       {
-        "code": "801110",
-        "name": "家用电器",
-        "change_pct": 1.3,
-        "index_val": 9075.67
-      },
-      {
-        "code": "801130",
-        "name": "纺织服饰",
-        "change_pct": 1.26,
-        "index_val": 1467.55
-      },
-      {
         "code": "801140",
         "name": "轻工制造",
-        "change_pct": 1.26,
-        "index_val": 1862.62
+        "change_pct": 1.31,
+        "index_val": 1863.47
       },
       {
         "code": "801210",
         "name": "社会服务",
-        "change_pct": 1.14,
-        "index_val": 7011.83
+        "change_pct": 1.3,
+        "index_val": 7023.39
+      },
+      {
+        "code": "801110",
+        "name": "家用电器",
+        "change_pct": 1.25,
+        "index_val": 9070.67
+      },
+      {
+        "code": "801130",
+        "name": "纺织服饰",
+        "change_pct": 1.15,
+        "index_val": 1465.91
       },
       {
         "code": "801200",
         "name": "商贸零售",
-        "change_pct": 1.1,
-        "index_val": 1669.0
+        "change_pct": 1.14,
+        "index_val": 1669.72
       }
     ],
     "outflow_top5": [
       {
         "code": "801080",
         "name": "电子",
-        "change_pct": -2.56,
-        "index_val": 6383.13
+        "change_pct": -2.64,
+        "index_val": 6377.68
       },
       {
         "code": "801750",
         "name": "计算机",
-        "change_pct": -2.38,
-        "index_val": 4038.4
+        "change_pct": -2.3,
+        "index_val": 4041.54
       },
       {
         "code": "801050",
         "name": "有色金属",
-        "change_pct": -1.94,
-        "index_val": 6045.93
+        "change_pct": -1.92,
+        "index_val": 6047.58
       },
       {
         "code": "801740",
         "name": "国防军工",
         "change_pct": -1.84,
-        "index_val": 1397.98
+        "index_val": 1398.04
       },
       {
         "code": "801770",
         "name": "通信",
-        "change_pct": -1.42,
-        "index_val": 4416.36
+        "change_pct": -1.65,
+        "index_val": 4406.19
       }
     ]
   },
   "breakout_stocks": [],
   "delivery_countdown": {
     "next_date": "2026-12-18",
-    "days_left": 7,
+    "days_left": 6,
     "all_dates": [
       "2026-01-16",
       "2026-02-20",
@@ -257,7 +257,7 @@
       "2026-11-20",
       "2026-12-18"
     ],
-    "today": "2026-12-11"
+    "today": "2026-12-12"
   },
   "limit_up_height": {
     "main_board": {
