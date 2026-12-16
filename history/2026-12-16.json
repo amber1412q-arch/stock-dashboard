@@ -1,0 +1,649 @@
+{
+  "updated_at": "2026-12-16T03:28:33+08:00",
+  "data_date": "2026-12-16",
+  "is_trading_day": true,
+  "market_overview": {
+    "total_turnover": 8553.55,
+    "prev_turnover": null,
+    "ma5_turnover": 8553.55,
+    "ma5_ready": false,
+    "advancing": 2519,
+    "declining": 2868,
+    "limit_up": 43,
+    "limit_down": 21
+  },
+  "turnover_history": [
+    [
+      "2026-12-16",
+      8553.55
+    ]
+  ],
+  "commodities": {
+    "brent": {
+      "name": "布伦特原油",
+      "price": 83.92,
+      "pre_close": 83.9,
+      "change_pct": 0.02,
+      "high": 84.01,
+      "low": 83.1
+    },
+    "sc": {
+      "name": "上海原油SC",
+      "price": 541.5,
+      "pre_close": 540.0,
+      "change_pct": 0.28,
+      "high": 549.0,
+      "low": 535.1
+    },
+    "gold_comex": {
+      "name": "纽约金(COMEX)",
+      "price": 3706.07,
+      "pre_close": 3707.7,
+      "change_pct": -0.04,
+      "high": 3727.2,
+      "low": 3690.5
+    },
+    "silver_comex": {
+      "name": "纽约银(COMEX)",
+      "price": 42.77,
+      "pre_close": 42.73,
+      "change_pct": 0.07,
+      "high": 43.02,
+      "low": 42.15
+    }
+  },
+  "etfs": [
+    {
+      "code": "510300",
+      "name": "沪深300ETF",
+      "price": 4.082,
+      "change_pct": 0.42,
+      "mkt_cap_yi": 2446.44,
+      "mkt_cap_change_1d": null,
+      "mkt_cap_change_5d": null
+    },
+    {
+      "code": "510500",
+      "name": "中证500ETF",
+      "price": 6.663,
+      "change_pct": 0.95,
+      "mkt_cap_yi": 970.3,
+      "mkt_cap_change_1d": null,
+      "mkt_cap_change_5d": null
+    },
+    {
+      "code": "159915",
+      "name": "创业板ETF",
+      "price": 2.392,
+      "change_pct": 1.96,
+      "mkt_cap_yi": 1501.8,
+      "mkt_cap_change_1d": null,
+      "mkt_cap_change_5d": null
+    },
+    {
+      "code": "588000",
+      "name": "科创50ETF",
+      "price": 1.438,
+      "change_pct": 1.27,
+      "mkt_cap_yi": 1521.24,
+      "mkt_cap_change_1d": null,
+      "mkt_cap_change_5d": null
+    },
+    {
+      "code": "515080",
+      "name": "中证红利ETF",
+      "price": 1.586,
+      "change_pct": -0.25,
+      "mkt_cap_yi": 116.03,
+      "mkt_cap_change_1d": null,
+      "mkt_cap_change_5d": null
+    },
+    {
+      "code": "512000",
+      "name": "券商ETF",
+      "price": 0.461,
+      "change_pct": -0.22,
+      "mkt_cap_yi": 323.65,
+      "mkt_cap_change_1d": null,
+      "mkt_cap_change_5d": null
+    },
+    {
+      "code": "513180",
+      "name": "恒生科技ETF",
+      "price": 0.444,
+      "change_pct": -0.89,
+      "mkt_cap_yi": 399.84,
+      "mkt_cap_change_1d": null,
+      "mkt_cap_change_5d": null
+    }
+  ],
+  "northbound": [
+    {
+      "code": "002371",
+      "name": "北方华创",
+      "price": 570.15,
+      "change_pct": 2.23,
+      "market_cap": 4147.6,
+      "net_buy": 17.24
+    },
+    {
+      "code": "002281",
+      "name": "光迅科技",
+      "price": 108.09,
+      "change_pct": 1.12,
+      "market_cap": 849.6,
+      "net_buy": 10.32
+    },
+    {
+      "code": "300502",
+      "name": "新易盛",
+      "price": 202.7,
+      "change_pct": 7.25,
+      "market_cap": 2543.3,
+      "net_buy": 7.75
+    },
+    {
+      "code": "603986",
+      "name": "兆易创新",
+      "price": 226.16,
+      "change_pct": 2.19,
+      "market_cap": 1516.9,
+      "net_buy": 6.07
+    },
+    {
+      "code": "688012",
+      "name": "中微公司",
+      "price": 278.72,
+      "change_pct": 2.17,
+      "market_cap": 2626.1,
+      "net_buy": 5.87
+    }
+  ],
+  "omo": {
+    "matured": null,
+    "new_issue": null,
+    "net": null,
+    "trade_date": null
+  },
+  "margin": {
+    "balance": 22139.5888,
+    "balance_change": 84.59,
+    "long_balance": 21839.8406,
+    "short_balance": 299.7482,
+    "trade_date": "2026-12-14"
+  },
+  "sector_flow": {
+    "source": "sw",
+    "inflow_top5": [
+      {
+        "code": "801770",
+        "name": "通信",
+        "change_pct": 3.44,
+        "index_val": 4617.33
+      },
+      {
+        "code": "801080",
+        "name": "电子",
+        "change_pct": 2.32,
+        "index_val": 6556.03
+      },
+      {
+        "code": "801890",
+        "name": "机械设备",
+        "change_pct": 1.61,
+        "index_val": 1833.74
+      },
+      {
+        "code": "801950",
+        "name": "煤炭",
+        "change_pct": 1.22,
+        "index_val": 3289.67
+      },
+      {
+        "code": "801730",
+        "name": "电力设备",
+        "change_pct": 1.07,
+        "index_val": 6764.39
+      }
+    ],
+    "outflow_top5": [
+      {
+        "code": "801980",
+        "name": "美容护理",
+        "change_pct": -2.06,
+        "index_val": 3184.54
+      },
+      {
+        "code": "801120",
+        "name": "食品饮料",
+        "change_pct": -1.8,
+        "index_val": 15416.59
+      },
+      {
+        "code": "801200",
+        "name": "商贸零售",
+        "change_pct": -1.68,
+        "index_val": 1630.21
+      },
+      {
+        "code": "801210",
+        "name": "社会服务",
+        "change_pct": -1.24,
+        "index_val": 6826.06
+      },
+      {
+        "code": "801110",
+        "name": "家用电器",
+        "change_pct": -1.08,
+        "index_val": 9012.96
+      }
+    ]
+  },
+  "breakout_stocks": [],
+  "delivery_countdown": {
+    "next_date": "2026-12-18",
+    "days_left": 2,
+    "all_dates": [
+      "2026-01-16",
+      "2026-02-20",
+      "2026-03-20",
+      "2026-04-17",
+      "2026-05-15",
+      "2026-06-19",
+      "2026-07-17",
+      "2026-08-21",
+      "2026-09-18",
+      "2026-10-16",
+      "2026-11-20",
+      "2026-12-18"
+    ],
+    "today": "2026-12-16"
+  },
+  "limit_up_height": {
+    "main_board": {
+      "days": 3,
+      "code": "600376",
+      "name": "首开股份",
+      "change_pct": 10.07
+    },
+    "chinext_star": {
+      "days": 1,
+      "code": "300608",
+      "name": "思特奇",
+      "change_pct": 19.98
+    }
+  },
+  "top_10day_gainers": [
+    {
+      "code": "301287",
+      "name": "康力源",
+      "price": 54.86,
+      "today_chg": 8.633663,
+      "turnover": 306574570,
+      "ret_10d": 68.31
+    },
+    {
+      "code": "002268",
+      "name": "电科网安",
+      "price": 23,
+      "today_chg": -1.287554,
+      "turnover": 2737568800,
+      "ret_10d": 64.5
+    },
+    {
+      "code": "603112",
+      "name": "华翔股份",
+      "price": 23.81,
+      "today_chg": 1.752137,
+      "turnover": 534566860,
+      "ret_10d": 59.4
+    },
+    {
+      "code": "603370",
+      "name": "华新精科",
+      "price": 34.5,
+      "today_chg": -5.686167,
+      "turnover": 645990680,
+      "ret_10d": 51.95
+    },
+    {
+      "code": "000721",
+      "name": "西安饮食",
+      "price": 8.97,
+      "today_chg": -10.03009,
+      "turnover": 432910290,
+      "ret_10d": 47.78
+    },
+    {
+      "code": "002086",
+      "name": "东方海洋",
+      "price": 6.8,
+      "today_chg": 1.796407,
+      "turnover": 3438178500,
+      "ret_10d": 46.79
+    },
+    {
+      "code": "600171",
+      "name": "上海贝岭",
+      "price": 27.22,
+      "today_chg": 6.577917,
+      "turnover": 2218746700,
+      "ret_10d": 39.85
+    },
+    {
+      "code": "003013",
+      "name": "地铁设计",
+      "price": 25.93,
+      "today_chg": 5.44937,
+      "turnover": 260262090,
+      "ret_10d": 39.31
+    },
+    {
+      "code": "300258",
+      "name": "精锻科技",
+      "price": 11.65,
+      "today_chg": 1.392515,
+      "turnover": 631776110,
+      "ret_10d": 38.45
+    },
+    {
+      "code": "002467",
+      "name": "二六三",
+      "price": 5.88,
+      "today_chg": -4.390244,
+      "turnover": 1460622900,
+      "ret_10d": 38.05
+    }
+  ],
+  "chip_concentration": [
+    {
+      "code": "000001",
+      "name": "平安银行",
+      "price": 11.87,
+      "change_pct": -0.335852,
+      "market_cap": 2303.4,
+      "turnover_rate": 0.35,
+      "turnover": 8.1,
+      "concentration_90": 9.81,
+      "holder_date": "2026-09-30"
+    },
+    {
+      "code": "000651",
+      "name": "格力电器",
+      "price": 39.68,
+      "change_pct": -1.047382,
+      "market_cap": 2187.5,
+      "turnover_rate": 0.31,
+      "turnover": 6.79,
+      "concentration_90": 13.79,
+      "holder_date": "2026-09-30"
+    },
+    {
+      "code": "000725",
+      "name": "京东方Ａ",
+      "price": 4.38,
+      "change_pct": 0.228833,
+      "market_cap": 1540.7,
+      "turnover_rate": 0.62,
+      "turnover": 9.48,
+      "concentration_90": 6.48,
+      "holder_date": "2026-09-30"
+    },
+    {
+      "code": "000100",
+      "name": "TCL科技",
+      "price": 4.85,
+      "change_pct": 0.414079,
+      "market_cap": 975.6,
+      "turnover_rate": 0.53,
+      "turnover": 5.2,
+      "concentration_90": 5.74,
+      "holder_date": "2026-09-30"
+    },
+    {
+      "code": "000703",
+      "name": "恒逸石化",
+      "price": 11.39,
+      "change_pct": -0.087719,
+      "market_cap": 465.5,
+      "turnover_rate": 0.42,
+      "turnover": 1.92,
+      "concentration_90": 27.3,
+      "holder_date": "2026-09-30"
+    },
+    {
+      "code": "000559",
+      "name": "万向钱潮",
+      "price": 12.1,
+      "change_pct": 0.082713,
+      "market_cap": 402.6,
+      "turnover_rate": 4.97,
+      "turnover": 20.1,
+      "concentration_90": 5.04,
+      "holder_date": "2026-09-30"
+    },
+    {
+      "code": "000729",
+      "name": "燕京啤酒",
+      "price": 12.71,
+      "change_pct": -1.625387,
+      "market_cap": 318.7,
+      "turnover_rate": 0.57,
+      "turnover": 1.82,
+      "concentration_90": 6.35,
+      "holder_date": "2026-12-10"
+    },
+    {
+      "code": "000661",
+      "name": "长春高新",
+      "price": 70,
+      "change_pct": -0.539926,
+      "market_cap": 275.9,
+      "turnover_rate": 0.47,
+      "turnover": 1.29,
+      "concentration_90": 9.5,
+      "holder_date": "2026-09-30"
+    },
+    {
+      "code": "000400",
+      "name": "许继电气",
+      "price": 26.41,
+      "change_pct": -2.582073,
+      "market_cap": 268.1,
+      "turnover_rate": 1.17,
+      "turnover": 3.14,
+      "concentration_90": 6.54,
+      "holder_date": "2026-09-30"
+    },
+    {
+      "code": "000062",
+      "name": "深圳华强",
+      "price": 22.58,
+      "change_pct": -0.265018,
+      "market_cap": 235.9,
+      "turnover_rate": 3.11,
+      "turnover": 7.27,
+      "concentration_90": 7.29,
+      "holder_date": "2026-11-30"
+    },
+    {
+      "code": "000598",
+      "name": "兴蓉环境",
+      "price": 7.66,
+      "change_pct": -0.130378,
+      "market_cap": 228.8,
+      "turnover_rate": 0.45,
+      "turnover": 1.03,
+      "concentration_90": 7.74,
+      "holder_date": "2026-09-30"
+    }
+  ],
+  "hotmoney": {
+    "date": "2026-12-15",
+    "total_net_yi": 11.41,
+    "entries": [
+      {
+        "name": "四川长虹",
+        "code": "",
+        "net_buy": 4.29,
+        "ratio_pct": 38.7,
+        "seats": []
+      },
+      {
+        "name": "万向钱潮",
+        "code": "",
+        "net_buy": 1.84,
+        "ratio_pct": 30.2,
+        "seats": [
+          "温州帮",
+          "章盟主",
+          "深股通专用"
+        ]
+      },
+      {
+        "name": "猎奇智能",
+        "code": "",
+        "net_buy": 1.82,
+        "ratio_pct": 41.9,
+        "seats": []
+      },
+      {
+        "name": "兆威机电",
+        "code": "",
+        "net_buy": 1.8,
+        "ratio_pct": 73.3,
+        "seats": [
+          "深股通专用"
+        ]
+      },
+      {
+        "name": "国茂股份",
+        "code": "",
+        "net_buy": 1.66,
+        "ratio_pct": 20.8,
+        "seats": []
+      }
+    ],
+    "seats": [
+      {
+        "name": "陈小群",
+        "stocks": [
+          {
+            "name": "设计总院",
+            "net_yi": 0.09
+          }
+        ]
+      },
+      {
+        "name": "温州帮",
+        "stocks": [
+          {
+            "name": "万向钱潮",
+            "net_yi": 0.52
+          },
+          {
+            "name": "巨轮智能",
+            "net_yi": 0.42
+          },
+          {
+            "name": "电子城",
+            "net_yi": 0.23
+          },
+          {
+            "name": "尚水智能",
+            "net_yi": 0.19
+          },
+          {
+            "name": "大港股份",
+            "net_yi": 0.16
+          }
+        ]
+      },
+      {
+        "name": "方新侠",
+        "stocks": [
+          {
+            "name": "峨眉山A",
+            "net_yi": 0.22
+          }
+        ]
+      },
+      {
+        "name": "章盟主",
+        "stocks": [
+          {
+            "name": "万向钱潮",
+            "net_yi": 0.69
+          },
+          {
+            "name": "中恒电气",
+            "net_yi": 0.65
+          },
+          {
+            "name": "大港股份",
+            "net_yi": 0.29
+          },
+          {
+            "name": "康力源",
+            "net_yi": -0.14
+          },
+          {
+            "name": "荣联科技",
+            "net_yi": -0.7
+          }
+        ]
+      },
+      {
+        "name": "欢乐海岸",
+        "stocks": [
+          {
+            "name": "一鸣食品",
+            "net_yi": -0.12
+          },
+          {
+            "name": "常山北明",
+            "net_yi": -0.62
+          }
+        ]
+      },
+      {
+        "name": "深股通专用",
+        "stocks": [
+          {
+            "name": "兆威机电",
+            "net_yi": 0.71
+          },
+          {
+            "name": "博腾股份",
+            "net_yi": 0.58
+          },
+          {
+            "name": "精锻科技",
+            "net_yi": 0.45
+          },
+          {
+            "name": "卡莱特",
+            "net_yi": 0.29
+          },
+          {
+            "name": "二六三",
+            "net_yi": 0.2
+          }
+        ]
+      },
+      {
+        "name": "苏南帮",
+        "stocks": [
+          {
+            "name": "西安饮食",
+            "net_yi": 0.53
+          },
+          {
+            "name": "光迅科技",
+            "net_yi": -4.12
+          }
+        ]
+      }
+    ]
+  }
+}
