@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:01:02+08:00",
+  "updated_at": "2026-12-17T14:53:27+08:00",
   "data_date": "2026-12-17",
   "is_trading_day": true,
   "market_overview": {
@@ -21,10 +21,10 @@
   "commodities": {
     "brent": {
       "name": "布伦特原油",
-      "price": 88.86,
-      "pre_close": 88.83,
-      "change_pct": 0.03,
-      "high": 88.98,
+      "price": 88.85,
+      "pre_close": 88.82,
+      "change_pct": 0.04,
+      "high": 89.15,
       "low": 86.45
     },
     "sc": {
@@ -37,17 +37,17 @@
     },
     "gold_comex": {
       "name": "纽约金(COMEX)",
-      "price": 3696.95,
-      "pre_close": 3694.8,
-      "change_pct": 0.06,
+      "price": 3689.95,
+      "pre_close": 3691.5,
+      "change_pct": -0.04,
       "high": 3718.2,
       "low": 3671.0
     },
     "silver_comex": {
       "name": "纽约银(COMEX)",
       "price": 43.61,
-      "pre_close": 43.55,
-      "change_pct": 0.13,
+      "pre_close": 43.57,
+      "change_pct": 0.1,
       "high": 44.03,
       "low": 42.48
     }
@@ -58,7 +58,7 @@
       "name": "沪深300ETF",
       "price": 4.069,
       "change_pct": -0.05,
-      "mkt_cap_yi": 2442.9,
+      "mkt_cap_yi": 2470.77,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -67,7 +67,7 @@
       "name": "中证500ETF",
       "price": 6.585,
       "change_pct": -0.44,
-      "mkt_cap_yi": 974.54,
+      "mkt_cap_yi": 971.09,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -85,7 +85,7 @@
       "name": "科创50ETF",
       "price": 1.416,
       "change_pct": -0.21,
-      "mkt_cap_yi": 1497.54,
+      "mkt_cap_yi": 1501.41,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -94,7 +94,7 @@
       "name": "中证红利ETF",
       "price": 1.571,
       "change_pct": -0.7,
-      "mkt_cap_yi": 115.06,
+      "mkt_cap_yi": 115.55,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -103,7 +103,7 @@
       "name": "券商ETF",
       "price": 0.458,
       "change_pct": -0.43,
-      "mkt_cap_yi": 321.76,
+      "mkt_cap_yi": 321.77,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -173,69 +173,69 @@
     "trade_date": "2026-12-16"
   },
   "sector_flow": {
-    "source": "sw",
+    "source": "fund_flow",
     "inflow_top5": [
       {
-        "code": "801770",
-        "name": "通信",
-        "change_pct": 1.47,
-        "index_val": 4651.44
+        "name": "通用设备",
+        "change_pct": 4.9,
+        "net_flow": -7.11,
+        "leader": "同星科技"
       },
       {
-        "code": "801230",
-        "name": "综合",
-        "change_pct": 1.41,
-        "index_val": 3192.44
+        "name": "通信设备",
+        "change_pct": 4.4,
+        "net_flow": -7.93,
+        "leader": "广和通"
       },
       {
-        "code": "801050",
-        "name": "有色金属",
-        "change_pct": 0.88,
-        "index_val": 6161.29
+        "name": "5G",
+        "change_pct": 2.9,
+        "net_flow": -11.0,
+        "leader": "慧为智能"
       },
       {
-        "code": "801080",
-        "name": "电子",
-        "change_pct": 0.48,
-        "index_val": 6471.94
+        "name": "金属铅",
+        "change_pct": 3.5,
+        "net_flow": -11.0,
+        "leader": "粤宏远A"
       },
       {
-        "code": "801750",
-        "name": "计算机",
-        "change_pct": 0.35,
-        "index_val": 3996.93
+        "name": "元件",
+        "change_pct": 1.2,
+        "net_flow": -13.34,
+        "leader": "科翔股份"
       }
     ],
     "outflow_top5": [
       {
-        "code": "801760",
-        "name": "传媒",
-        "change_pct": -0.85,
-        "index_val": 617.52
+        "name": "文化传媒概念",
+        "change_pct": -0.9,
+        "net_flow": -18.0,
+        "leader": "荣信文化"
       },
       {
-        "code": "801160",
-        "name": "公用事业",
-        "change_pct": -0.82,
-        "index_val": 2375.32
+        "name": "手机游戏",
+        "change_pct": -2.4,
+        "net_flow": -18.0,
+        "leader": "万隆光电"
       },
       {
-        "code": "801120",
-        "name": "食品饮料",
-        "change_pct": -0.73,
-        "index_val": 15360.67
+        "name": "光伏设备",
+        "change_pct": -1.4,
+        "net_flow": -17.65,
+        "leader": "琏升科技"
       },
       {
-        "code": "801040",
-        "name": "钢铁",
-        "change_pct": -0.7,
-        "index_val": 1891.72
+        "name": "证金持股",
+        "change_pct": -0.6,
+        "net_flow": -17.0,
+        "leader": "新华保险"
       },
       {
-        "code": "801970",
-        "name": "环保",
-        "change_pct": -0.51,
-        "index_val": 1553.71
+        "name": "旅游概念",
+        "change_pct": -0.4,
+        "net_flow": -17.0,
+        "leader": "金马游乐"
       }
     ]
   },
@@ -261,16 +261,16 @@
   },
   "limit_up_height": {
     "main_board": {
-      "days": 0,
-      "code": "",
-      "name": "",
-      "change_pct": 0
+      "days": 4,
+      "code": "600376",
+      "name": "首开股份",
+      "change_pct": 10.09
     },
     "chinext_star": {
-      "days": 0,
-      "code": "",
-      "name": "",
-      "change_pct": 0
+      "days": 2,
+      "code": "300608",
+      "name": "思特奇",
+      "change_pct": 20.0
     }
   },
   "top_10day_gainers": [
