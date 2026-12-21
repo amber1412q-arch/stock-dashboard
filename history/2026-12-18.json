@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T16:14:48+08:00",
+  "updated_at": "2026-12-21T17:31:48+08:00",
   "data_date": "2026-12-18",
   "is_trading_day": true,
   "market_overview": {
@@ -21,9 +21,9 @@
   "commodities": {
     "brent": {
       "name": "布伦特原油",
-      "price": 88.41,
-      "pre_close": 88.37,
-      "change_pct": 0.05,
+      "price": 87.85,
+      "pre_close": 87.93,
+      "change_pct": -0.09,
       "high": 88.86,
       "low": 87.2
     },
@@ -37,17 +37,17 @@
     },
     "gold_comex": {
       "name": "纽约金(COMEX)",
-      "price": 3644.7,
-      "pre_close": 3646.3,
-      "change_pct": -0.04,
+      "price": 3638.04,
+      "pre_close": 3638.7,
+      "change_pct": -0.02,
       "high": 3708.0,
       "low": 3629.4
     },
     "silver_comex": {
       "name": "纽约银(COMEX)",
-      "price": 42.28,
-      "pre_close": 42.3,
-      "change_pct": -0.05,
+      "price": 42.22,
+      "pre_close": 42.23,
+      "change_pct": -0.02,
       "high": 43.84,
       "low": 42.1
     }
@@ -173,69 +173,69 @@
     "trade_date": "2026-12-18"
   },
   "sector_flow": {
-    "source": "sw",
+    "source": "fund_flow",
     "inflow_top5": [
       {
-        "code": "801750",
-        "name": "计算机",
-        "change_pct": 4.77,
-        "index_val": 4138.78
+        "name": "汽车零部件",
+        "change_pct": 5.4,
+        "net_flow": -30.41,
+        "leader": "德尔股份"
       },
       {
-        "code": "801760",
-        "name": "传媒",
-        "change_pct": 3.78,
-        "index_val": 633.51
+        "name": "军工装备",
+        "change_pct": 2.1,
+        "net_flow": -33.9,
+        "leader": "三角防务"
       },
       {
-        "code": "801740",
-        "name": "国防军工",
-        "change_pct": 3.11,
-        "index_val": 1431.33
+        "name": "IT服务",
+        "change_pct": 3.5,
+        "net_flow": -34.39,
+        "leader": "国子软件"
       },
       {
-        "code": "801880",
-        "name": "汽车",
-        "change_pct": 2.36,
-        "index_val": 5877.6
+        "name": "文化传媒",
+        "change_pct": 2.0,
+        "net_flow": -52.33,
+        "leader": "元隆雅图"
       },
       {
-        "code": "801730",
-        "name": "电力设备",
-        "change_pct": 1.79,
-        "index_val": 6739.16
+        "name": "软件开发",
+        "change_pct": 7.5,
+        "net_flow": -65.93,
+        "leader": "高伟达"
       }
     ],
     "outflow_top5": [
       {
-        "code": "801950",
-        "name": "煤炭",
-        "change_pct": -1.04,
-        "index_val": 3261.28
-      },
-      {
-        "code": "801780",
         "name": "银行",
-        "change_pct": -0.7,
-        "index_val": 4353.45
+        "change_pct": -1.5,
+        "net_flow": -22.82,
+        "leader": "浦发银行"
       },
       {
-        "code": "801160",
-        "name": "公用事业",
-        "change_pct": -0.58,
-        "index_val": 2372.53
+        "name": "证金持股",
+        "change_pct": -0.6,
+        "net_flow": -17.0,
+        "leader": "人民网"
       },
       {
-        "code": "801120",
-        "name": "食品饮料",
-        "change_pct": -0.55,
-        "index_val": 15336.88
+        "name": "猪肉",
+        "change_pct": -0.8,
+        "net_flow": -1.0,
+        "leader": "天域生物"
       },
       {
-        "code": "801170",
-        "name": "交通运输",
-        "change_pct": -0.06,
-        "index_val": 2069.27
+        "name": "土地流转",
+        "change_pct": -0.0,
+        "net_flow": 0,
+        "leader": "ST棕榈"
+      },
+      {
+        "name": "赛马概念",
+        "change_pct": -6.2,
+        "net_flow": 0,
+        "leader": "新华都"
       }
     ]
   },
