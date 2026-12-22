@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:06:28+08:00",
+  "updated_at": "2026-12-22T15:31:54+08:00",
   "data_date": "2026-12-22",
   "is_trading_day": true,
   "market_overview": {
@@ -21,9 +21,9 @@
   "commodities": {
     "brent": {
       "name": "布伦特原油",
-      "price": 90.96,
-      "pre_close": 90.82,
-      "change_pct": 0.16,
+      "price": 91.12,
+      "pre_close": 91.03,
+      "change_pct": 0.1,
       "high": 92.03,
       "low": 88.13
     },
@@ -37,17 +37,17 @@
     },
     "gold_comex": {
       "name": "纽约金(COMEX)",
-      "price": 3628.76,
-      "pre_close": 3626.8,
-      "change_pct": 0.05,
+      "price": 3629.38,
+      "pre_close": 3627.8,
+      "change_pct": 0.04,
       "high": 3646.4,
       "low": 3583.9
     },
     "silver_comex": {
       "name": "纽约银(COMEX)",
-      "price": 41.79,
-      "pre_close": 41.7,
-      "change_pct": 0.22,
+      "price": 41.87,
+      "pre_close": 41.78,
+      "change_pct": 0.2,
       "high": 42.52,
       "low": 40.88
     }
