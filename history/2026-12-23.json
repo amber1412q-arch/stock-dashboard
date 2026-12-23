@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:32:14+08:00",
+  "updated_at": "2026-12-23T15:28:13+08:00",
   "data_date": "2026-12-23",
   "is_trading_day": true,
   "market_overview": {
@@ -21,11 +21,11 @@
   "commodities": {
     "brent": {
       "name": "布伦特原油",
-      "price": 88.35,
-      "pre_close": 88.36,
-      "change_pct": -0.02,
+      "price": 88.03,
+      "pre_close": 88.03,
+      "change_pct": -0.0,
       "high": 91.44,
-      "low": 88.23
+      "low": 87.91
     },
     "sc": {
       "name": "上海原油SC",
@@ -37,17 +37,17 @@
     },
     "gold_comex": {
       "name": "纽约金(COMEX)",
-      "price": 3595.67,
-      "pre_close": 3596.2,
+      "price": 3587.42,
+      "pre_close": 3587.9,
       "change_pct": -0.01,
       "high": 3628.6,
-      "low": 3588.3
+      "low": 3581.6
     },
     "silver_comex": {
       "name": "纽约银(COMEX)",
-      "price": 40.98,
-      "pre_close": 40.98,
-      "change_pct": -0.01,
+      "price": 41.01,
+      "pre_close": 41.02,
+      "change_pct": -0.03,
       "high": 41.97,
       "low": 40.84
     }
@@ -58,7 +58,7 @@
       "name": "沪深300ETF",
       "price": 4.003,
       "change_pct": -0.72,
-      "mkt_cap_yi": 2695.38,
+      "mkt_cap_yi": 2684.79,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -67,7 +67,7 @@
       "name": "中证500ETF",
       "price": 6.412,
       "change_pct": -1.72,
-      "mkt_cap_yi": 935.83,
+      "mkt_cap_yi": 929.78,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -85,7 +85,7 @@
       "name": "科创50ETF",
       "price": 1.317,
       "change_pct": -2.66,
-      "mkt_cap_yi": 1426.62,
+      "mkt_cap_yi": 1420.7,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -94,7 +94,7 @@
       "name": "中证红利ETF",
       "price": 1.566,
       "change_pct": 0.51,
-      "mkt_cap_yi": 118.42,
+      "mkt_cap_yi": 118.85,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -103,7 +103,7 @@
       "name": "券商ETF",
       "price": 0.457,
       "change_pct": -0.44,
-      "mkt_cap_yi": 319.67,
+      "mkt_cap_yi": 319.31,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -112,7 +112,7 @@
       "name": "恒生科技ETF",
       "price": 0.449,
       "change_pct": 0.9,
-      "mkt_cap_yi": 403.13,
+      "mkt_cap_yi": 402.64,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     }
