@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25T07:20:23+08:00",
+  "updated_at": "2026-12-25T14:55:17+08:00",
   "data_date": "2026-12-25",
   "is_trading_day": true,
   "market_overview": {
-    "total_turnover": 12349.95,
+    "total_turnover": 12349.99,
     "prev_turnover": null,
-    "ma5_turnover": 12349.95,
+    "ma5_turnover": 12349.99,
     "ma5_ready": false,
     "advancing": 735,
     "declining": 4788,
@@ -15,7 +15,7 @@
   "turnover_history": [
     [
       "2026-12-25",
-      12349.95
+      12349.99
     ]
   ],
   "commodities": {
@@ -29,11 +29,11 @@
     },
     "sc": {
       "name": "上海原油SC",
-      "price": 570.4,
+      "price": 571.9,
       "pre_close": 568.0,
-      "change_pct": 0.42,
-      "high": 580.6,
-      "low": 564.2
+      "change_pct": 0.69,
+      "high": 570.4,
+      "low": 563.6
     },
     "gold_comex": {
       "name": "纽约金(COMEX)",
@@ -119,36 +119,20 @@
   ],
   "northbound": [
     {
-      "code": "002050",
-      "name": "三花智控",
-      "price": 35.37,
-      "change_pct": -1.86,
-      "market_cap": 1305.5,
-      "net_buy": 7.45
+      "code": "600519",
+      "name": "贵州茅台",
+      "price": 1531.49,
+      "change_pct": 0.31,
+      "market_cap": 19144.9,
+      "net_buy": 7.36
     },
     {
-      "code": "300124",
-      "name": "汇川技术",
-      "price": 59.69,
-      "change_pct": -0.88,
-      "market_cap": 1441.1,
-      "net_buy": 5.79
-    },
-    {
-      "code": "601689",
-      "name": "拓普集团",
-      "price": 50.94,
-      "change_pct": -4.87,
-      "market_cap": 885.2,
-      "net_buy": 5.58
-    },
-    {
-      "code": "300433",
-      "name": "蓝思科技",
-      "price": 24.34,
-      "change_pct": -4.44,
-      "market_cap": 1205.3,
-      "net_buy": 5.31
+      "code": "601318",
+      "name": "中国平安",
+      "price": 54.93,
+      "change_pct": 1.16,
+      "market_cap": 5855.6,
+      "net_buy": 6.96
     },
     {
       "code": "688981",
@@ -156,7 +140,23 @@
       "price": 115.5,
       "change_pct": 1.76,
       "market_cap": 2310.7,
-      "net_buy": 4.91
+      "net_buy": 6.69
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "price": 206.4,
+      "change_pct": -0.0,
+      "market_cap": 8793.9,
+      "net_buy": 4.99
+    },
+    {
+      "code": "600030",
+      "name": "中信证券",
+      "price": 25.38,
+      "change_pct": 1.16,
+      "market_cap": 3090.4,
+      "net_buy": 4.16
     }
   ],
   "omo": {
@@ -173,69 +173,69 @@
     "trade_date": "2026-12-23"
   },
   "sector_flow": {
-    "source": "fund_flow",
+    "source": "sw",
     "inflow_top5": [
       {
-        "name": "医疗服务",
-        "change_pct": 3.1,
-        "net_flow": -3.79,
-        "leader": "南模生物"
+        "code": "801790",
+        "name": "非银金融",
+        "change_pct": 0.91,
+        "index_val": 1608.95
       },
       {
-        "name": "电机",
-        "change_pct": 5.4,
-        "net_flow": -5.74,
-        "leader": "三协电机"
+        "code": "801780",
+        "name": "银行",
+        "change_pct": 0.86,
+        "index_val": 4497.54
       },
       {
-        "name": "工程机械",
-        "change_pct": 1.4,
-        "net_flow": -6.48,
-        "leader": "恒立液压"
+        "code": "801170",
+        "name": "交通运输",
+        "change_pct": 0.36,
+        "index_val": 2095.09
       },
       {
-        "name": "汽车零部件",
-        "change_pct": 3.4,
-        "net_flow": -20.29,
-        "leader": "舜宇精工"
+        "code": "801120",
+        "name": "食品饮料",
+        "change_pct": 0.14,
+        "index_val": 15437.5
       },
       {
-        "name": "通用设备",
-        "change_pct": 1.2,
-        "net_flow": -26.19,
-        "leader": "翔楼新材"
+        "code": "801960",
+        "name": "石油石化",
+        "change_pct": 0.02,
+        "index_val": 2568.77
       }
     ],
     "outflow_top5": [
       {
-        "name": "国企改革",
-        "change_pct": -1.4,
-        "net_flow": -90.0,
-        "leader": "重庆钢铁"
+        "code": "801080",
+        "name": "电子",
+        "change_pct": -3.81,
+        "index_val": 5815.93
       },
       {
-        "name": "绿色电力",
-        "change_pct": -2.0,
-        "net_flow": -47.0,
-        "leader": "双环传动"
+        "code": "801230",
+        "name": "综合",
+        "change_pct": -3.8,
+        "index_val": 2932.65
       },
       {
-        "name": "西部大开发",
-        "change_pct": -1.9,
-        "net_flow": -36.0,
-        "leader": "瑞迪智驱"
+        "code": "801760",
+        "name": "传媒",
+        "change_pct": -3.61,
+        "index_val": 599.39
       },
       {
-        "name": "央企国企改革",
-        "change_pct": -0.9,
-        "net_flow": -28.0,
-        "leader": "重庆钢铁"
+        "code": "801770",
+        "name": "通信",
+        "change_pct": -3.42,
+        "index_val": 4017.31
       },
       {
-        "name": "乡村振兴",
-        "change_pct": -3.0,
-        "net_flow": -23.0,
-        "leader": "思特奇"
+        "code": "801890",
+        "name": "机械设备",
+        "change_pct": -3.22,
+        "index_val": 1728.42
       }
     ]
   },
@@ -261,16 +261,16 @@
   },
   "limit_up_height": {
     "main_board": {
-      "days": 0,
-      "code": "",
-      "name": "",
-      "change_pct": 0
+      "days": 4,
+      "code": "002101",
+      "name": "广东鸿图",
+      "change_pct": 10.01
     },
     "chinext_star": {
-      "days": 0,
-      "code": "",
-      "name": "",
-      "change_pct": 0
+      "days": 1,
+      "code": "300340",
+      "name": "科恒股份",
+      "change_pct": 20.03
     }
   },
   "top_10day_gainers": [
