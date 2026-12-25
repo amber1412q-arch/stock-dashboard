@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T14:55:17+08:00",
+  "updated_at": "2026-12-25T15:28:04+08:00",
   "data_date": "2026-12-25",
   "is_trading_day": true,
   "market_overview": {
@@ -58,7 +58,7 @@
       "name": "沪深300ETF",
       "price": 3.978,
       "change_pct": -0.7,
-      "mkt_cap_yi": 2697.2,
+      "mkt_cap_yi": 2710.88,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -67,7 +67,7 @@
       "name": "中证500ETF",
       "price": 6.365,
       "change_pct": -1.27,
-      "mkt_cap_yi": 915.93,
+      "mkt_cap_yi": 911.66,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -85,7 +85,7 @@
       "name": "科创50ETF",
       "price": 1.309,
       "change_pct": -2.02,
-      "mkt_cap_yi": 1400.8,
+      "mkt_cap_yi": 1400.32,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -94,7 +94,7 @@
       "name": "中证红利ETF",
       "price": 1.565,
       "change_pct": 0.38,
-      "mkt_cap_yi": 119.93,
+      "mkt_cap_yi": 120.43,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -103,7 +103,7 @@
       "name": "券商ETF",
       "price": 0.458,
       "change_pct": 0.44,
-      "mkt_cap_yi": 319.64,
+      "mkt_cap_yi": 317.44,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
