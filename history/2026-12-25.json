@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T07:38:23+08:00",
+  "updated_at": "2026-12-28T18:14:23+08:00",
   "data_date": "2026-12-25",
   "is_trading_day": true,
   "market_overview": {
@@ -21,35 +21,35 @@
   "commodities": {
     "brent": {
       "name": "布伦特原油",
-      "price": 88.36,
-      "pre_close": 88.33,
-      "change_pct": 0.04,
-      "high": 88.75,
+      "price": 87.83,
+      "pre_close": 87.9,
+      "change_pct": -0.08,
+      "high": 89.4,
       "low": 87.12
     },
     "sc": {
       "name": "上海原油SC",
-      "price": 579.0,
-      "pre_close": 568.0,
-      "change_pct": 1.94,
-      "high": 570.4,
-      "low": 563.6
+      "price": 582.7,
+      "pre_close": 575.1,
+      "change_pct": 1.32,
+      "high": 579.0,
+      "low": 562.1
     },
     "gold_comex": {
       "name": "纽约金(COMEX)",
-      "price": 3609.74,
-      "pre_close": 3610.7,
-      "change_pct": -0.03,
+      "price": 3599.05,
+      "pre_close": 3599.4,
+      "change_pct": -0.01,
       "high": 3659.9,
-      "low": 3597.5
+      "low": 3594.1
     },
     "silver_comex": {
       "name": "纽约银(COMEX)",
-      "price": 41.87,
-      "pre_close": 41.88,
+      "price": 41.81,
+      "pre_close": 41.81,
       "change_pct": -0.0,
       "high": 43.24,
-      "low": 41.81
+      "low": 41.67
     }
   },
   "etfs": [
@@ -58,7 +58,7 @@
       "name": "沪深300ETF",
       "price": 3.971,
       "change_pct": -0.18,
-      "mkt_cap_yi": 2706.1,
+      "mkt_cap_yi": 2715.61,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -67,7 +67,7 @@
       "name": "中证500ETF",
       "price": 6.355,
       "change_pct": -0.16,
-      "mkt_cap_yi": 910.22,
+      "mkt_cap_yi": 911.72,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -85,7 +85,7 @@
       "name": "科创50ETF",
       "price": 1.282,
       "change_pct": -2.06,
-      "mkt_cap_yi": 1371.44,
+      "mkt_cap_yi": 1382.06,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -94,7 +94,7 @@
       "name": "中证红利ETF",
       "price": 1.57,
       "change_pct": 0.32,
-      "mkt_cap_yi": 120.81,
+      "mkt_cap_yi": 122.18,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -103,7 +103,7 @@
       "name": "券商ETF",
       "price": 0.459,
       "change_pct": 0.22,
-      "mkt_cap_yi": 318.13,
+      "mkt_cap_yi": 317.4,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -112,51 +112,51 @@
       "name": "恒生科技ETF",
       "price": 0.437,
       "change_pct": -2.89,
-      "mkt_cap_yi": 391.87,
+      "mkt_cap_yi": 392.09,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     }
   ],
   "northbound": [
     {
-      "code": "000651",
-      "name": "格力电器",
-      "price": 39.35,
-      "change_pct": -0.58,
-      "market_cap": 2169.3,
-      "net_buy": 2.22
+      "code": "601869",
+      "name": "长飞光纤",
+      "price": 224.75,
+      "change_pct": 7.59,
+      "market_cap": 913.2,
+      "net_buy": 5.03
     },
     {
-      "code": "000333",
-      "name": "美的集团",
-      "price": 95.24,
-      "change_pct": -0.48,
-      "market_cap": 6418.1,
-      "net_buy": 0.78
+      "code": "688498",
+      "name": "源杰科技",
+      "price": 675.59,
+      "change_pct": 3.3,
+      "market_cap": 831.3,
+      "net_buy": 3.91
     },
     {
-      "code": "000166",
-      "name": "申万宏源",
-      "price": 4.28,
-      "change_pct": 0.23,
-      "market_cap": 964.5,
-      "net_buy": 0.71
+      "code": "688256",
+      "name": "寒武纪",
+      "price": 839.98,
+      "change_pct": -1.64,
+      "market_cap": 5282.2,
+      "net_buy": 3.55
     },
     {
-      "code": "000568",
-      "name": "泸州老窖",
-      "price": 90.84,
-      "change_pct": -2.48,
-      "market_cap": 1336.4,
-      "net_buy": 0.66
+      "code": "601006",
+      "name": "大秦铁路",
+      "price": 4.86,
+      "change_pct": 1.89,
+      "market_cap": 960.3,
+      "net_buy": 3.38
     },
     {
-      "code": "000776",
-      "name": "广发证券",
-      "price": 18.97,
-      "change_pct": 0.32,
-      "market_cap": 1120.0,
-      "net_buy": 0.51
+      "code": "002384",
+      "name": "东山精密",
+      "price": 64.37,
+      "change_pct": 0.56,
+      "market_cap": 892.4,
+      "net_buy": 2.97
     }
   ],
   "omo": {
@@ -176,54 +176,66 @@
     "source": "fund_flow",
     "inflow_top5": [
       {
-        "name": "港口航运",
-        "change_pct": 1.5,
-        "net_flow": -0.42,
-        "leader": "盐田港"
+        "name": "证金持股",
+        "change_pct": 0.9,
+        "net_flow": 5.0,
+        "leader": "海螺水泥"
       },
       {
         "name": "银行",
         "change_pct": 1.0,
-        "net_flow": -28.5,
-        "leader": "农业银行"
+        "net_flow": 4.49,
+        "leader": "北京银行"
       },
       {
-        "name": "证金持股",
-        "change_pct": 0.8,
-        "net_flow": -35.0,
-        "leader": "中国太保"
+        "name": "稀土永磁",
+        "change_pct": 0.9,
+        "net_flow": 2.0,
+        "leader": "华宏科技"
+      },
+      {
+        "name": "电池",
+        "change_pct": 1.1,
+        "net_flow": -2.0,
+        "leader": "ST南都"
+      },
+      {
+        "name": "港口航运",
+        "change_pct": 2.6,
+        "net_flow": -5.26,
+        "leader": "北部湾港"
       }
     ],
     "outflow_top5": [
       {
-        "name": "机器人概念",
-        "change_pct": -3.2,
-        "net_flow": -300.0,
-        "leader": "麦克奥迪"
-      },
-      {
-        "name": "华为概念",
-        "change_pct": -5.5,
-        "net_flow": -239.0,
-        "leader": "三川智慧"
-      },
-      {
-        "name": "芯片概念",
-        "change_pct": -7.1,
-        "net_flow": -228.0,
-        "leader": "羲禾科技"
-      },
-      {
         "name": "人工智能",
-        "change_pct": -4.3,
-        "net_flow": -218.0,
-        "leader": "麦克奥迪"
+        "change_pct": -4.8,
+        "net_flow": -46.0,
+        "leader": "*ST赛为"
       },
       {
-        "name": "新能源汽车",
-        "change_pct": -3.5,
-        "net_flow": -216.0,
-        "leader": "科恒股份"
+        "name": "人形机器人",
+        "change_pct": -2.5,
+        "net_flow": -45.0,
+        "leader": "新锐股份"
+      },
+      {
+        "name": "AI应用",
+        "change_pct": -5.0,
+        "net_flow": -45.0,
+        "leader": "*ST航图"
+      },
+      {
+        "name": "机器人概念",
+        "change_pct": -3.7,
+        "net_flow": -43.0,
+        "leader": "*ST赛为"
+      },
+      {
+        "name": "小米概念",
+        "change_pct": -5.7,
+        "net_flow": -35.0,
+        "leader": "中京电子"
       }
     ]
   },
@@ -271,6 +283,30 @@
       "ret_10d": 79.75
     },
     {
+      "code": "300488",
+      "name": "恒锋工具",
+      "price": 52.6,
+      "today_chg": 8.341916,
+      "turnover": 1177355050,
+      "ret_10d": 56.41
+    },
+    {
+      "code": "688435",
+      "name": "英方软件",
+      "price": 36.56,
+      "today_chg": -2.972399,
+      "turnover": 409593150,
+      "ret_10d": 49.22
+    },
+    {
+      "code": "301148",
+      "name": "嘉戎技术",
+      "price": 60.09,
+      "today_chg": 9.036473,
+      "turnover": 282586910,
+      "ret_10d": 48.15
+    },
+    {
       "code": "000837",
       "name": "秦川机床",
       "price": 14.62,
@@ -279,11 +315,27 @@
       "ret_10d": 44.98
     },
     {
+      "code": "688577",
+      "name": "浙海德曼",
+      "price": 58.4,
+      "today_chg": 2.45614,
+      "turnover": 330008840,
+      "ret_10d": 43.52
+    },
+    {
       "code": "002101",
       "name": "广东鸿图",
       "price": 10.35,
       "today_chg": -2.908068,
       "turnover": 1214626500,
+      "ret_10d": 42.76
+    },
+    {
+      "code": "301513",
+      "name": "尚水智能",
+      "price": 69.81,
+      "today_chg": 6.841139,
+      "turnover": 552109610,
       "ret_10d": 42.76
     },
     {
@@ -301,46 +353,6 @@
       "today_chg": 10.035419,
       "turnover": 2405814200,
       "ret_10d": 41.64
-    },
-    {
-      "code": "000888",
-      "name": "峨眉山Ａ",
-      "price": 21.25,
-      "today_chg": 7.160867,
-      "turnover": 2560477200,
-      "ret_10d": 41.29
-    },
-    {
-      "code": "000795",
-      "name": "英洛华",
-      "price": 10.63,
-      "today_chg": -7.323452,
-      "turnover": 2061447300,
-      "ret_10d": 35.24
-    },
-    {
-      "code": "002045",
-      "name": "国光电器",
-      "price": 12.83,
-      "today_chg": 10.034305,
-      "turnover": 2088951100,
-      "ret_10d": 30.39
-    },
-    {
-      "code": "002235",
-      "name": "安妮股份",
-      "price": 7.99,
-      "today_chg": 10.055096,
-      "turnover": 912462320,
-      "ret_10d": 27.03
-    },
-    {
-      "code": "002472",
-      "name": "双环传动",
-      "price": 55.56,
-      "today_chg": -1.663717,
-      "turnover": 3078148700,
-      "ret_10d": 26.65
     }
   ],
   "chip_concentration": [
@@ -467,94 +479,86 @@
     }
   ],
   "hotmoney": {
-    "date": "2026-12-25",
-    "total_net_yi": 5.64,
+    "date": "2026-12-28",
+    "total_net_yi": 8.61,
     "entries": [
       {
-        "name": "启明星辰",
+        "name": "神州信息",
         "code": "",
-        "net_buy": 1.47,
-        "ratio_pct": 33.5,
+        "net_buy": 2.16,
+        "ratio_pct": 47.1,
+        "seats": [
+          "章盟主",
+          "深股通专用",
+          "机构专用"
+        ]
+      },
+      {
+        "name": "海能达",
+        "code": "",
+        "net_buy": 1.84,
+        "ratio_pct": 37.6,
+        "seats": [
+          "深股通专用",
+          "机构专用"
+        ]
+      },
+      {
+        "name": "龙蟠科技",
+        "code": "",
+        "net_buy": 1.67,
+        "ratio_pct": 39.0,
         "seats": [
           "机构专用",
-          "量化打板"
+          "量化打板",
+          "量化基金"
         ]
       },
       {
-        "name": "华宏科技",
+        "name": "国光电器",
         "code": "",
-        "net_buy": 1.37,
-        "ratio_pct": 43.9,
+        "net_buy": 1.53,
+        "ratio_pct": 47.5,
         "seats": [
-          "温州帮",
+          "章盟主",
+          "深股通专用",
+          "机构专用"
+        ]
+      },
+      {
+        "name": "新锐股份",
+        "code": "",
+        "net_buy": 1.41,
+        "ratio_pct": 42.9,
+        "seats": [
           "机构专用",
-          "量化打板"
-        ]
-      },
-      {
-        "name": "东方嘉盛",
-        "code": "",
-        "net_buy": 1.06,
-        "ratio_pct": 30.3,
-        "seats": [
-          "温州帮",
-          "章盟主",
-          "机构专用"
-        ]
-      },
-      {
-        "name": "常山北明",
-        "code": "",
-        "net_buy": 0.91,
-        "ratio_pct": 15.2,
-        "seats": [
-          "机构专用"
-        ]
-      },
-      {
-        "name": "三川智慧",
-        "code": "",
-        "net_buy": 0.83,
-        "ratio_pct": 89.5,
-        "seats": [
-          "温州帮",
-          "章盟主",
-          "机构专用"
+          "量化基金"
         ]
       }
     ],
     "seats": [
       {
-        "name": "炒股养家",
-        "stocks": [
-          {
-            "name": "天融信",
-            "net_yi": -0.52
-          }
-        ]
-      },
-      {
         "name": "温州帮",
         "stocks": [
           {
-            "name": "恒宝股份",
-            "net_yi": 0.3
-          },
-          {
             "name": "华宏科技",
-            "net_yi": 0.3
+            "net_yi": 0.35
           },
           {
-            "name": "三峡新材",
-            "net_yi": 0.28
+            "name": "威派格",
+            "net_yi": 0.26
           },
           {
-            "name": "三川智慧",
-            "net_yi": 0.17
+            "name": "长进光子",
+            "net_yi": 0.21
           },
           {
-            "name": "科恒股份",
-            "net_yi": 0.12
+            "name": "众捷股份",
+            "net_yi": 0.19
+          },
+          {
+            "name": "东华能源",
+            "net_yi": 0.05
           }
         ]
       },
@@ -562,24 +566,24 @@
         "name": "章盟主",
         "stocks": [
           {
-            "name": "三川智慧",
-            "net_yi": 0.65
+            "name": "神州信息",
+            "net_yi": 0.74
           },
           {
-            "name": "东方嘉盛",
-            "net_yi": 0.19
+            "name": "国光电器",
+            "net_yi": 0.43
           },
           {
-            "name": "广东鸿图",
-            "net_yi": -0.09
+            "name": "远信工业",
+            "net_yi": 0.3
           },
           {
-            "name": "二六三",
-            "net_yi": -0.48
+            "name": "永茂泰",
+            "net_yi": 0.14
           },
           {
-            "name": "东方海洋",
-            "net_yi": -0.76
+            "name": "ST欢瑞",
+            "net_yi": -0.06
           }
         ]
       },
@@ -587,20 +591,33 @@
         "name": "欢乐海岸",
         "stocks": [
           {
-            "name": "众泰汽车",
-            "net_yi": 0.05
+            "name": "九阳股份",
+            "net_yi": -0.04
+          }
+        ]
+      },
+      {
+        "name": "深股通专用",
+        "stocks": [
+          {
+            "name": "海能达",
+            "net_yi": 0.9
           },
           {
-            "name": "*ST华西",
-            "net_yi": 0.01
+            "name": "凯莱英",
+            "net_yi": 0.72
           },
           {
-            "name": "天普股份",
-            "net_yi": -0.01
+            "name": "秦川机床",
+            "net_yi": 0.7
           },
           {
-            "name": "*ST航图",
-            "net_yi": -0.02
+            "name": "国光电器",
+            "net_yi": 0.53
+          },
+          {
+            "name": "神州信息",
+            "net_yi": 0.53
           }
         ]
       },
@@ -608,49 +625,24 @@
         "name": "机构专用",
         "stocks": [
           {
-            "name": "常山北明",
-            "net_yi": 0.92
-          },
-          {
-            "name": "启明星辰",
-            "net_yi": 0.73
-          },
-          {
-            "name": "华宏科技",
-            "net_yi": 0.33
+            "name": "海能达",
+            "net_yi": 1.37
           },
           {
             "name": "尚水智能",
-            "net_yi": 0.26
+            "net_yi": 0.66
           },
           {
-            "name": "众泰汽车",
-            "net_yi": 0.25
-          }
-        ]
-      },
-      {
-        "name": "量化基金",
-        "stocks": [
-          {
-            "name": "科森科技",
-            "net_yi": 0.64
+            "name": "新锐股份",
+            "net_yi": 0.46
           },
           {
-            "name": "九安医疗",
-            "net_yi": 0.58
+            "name": "神州信息",
+            "net_yi": 0.42
           },
           {
-            "name": "粤宏远A",
-            "net_yi": 0.55
-          },
-          {
-            "name": "梅雁吉祥",
-            "net_yi": 0.34
-          },
-          {
-            "name": "视涯科技",
-            "net_yi": 0.3
+            "name": "恒锋工具",
+            "net_yi": 0.41
           }
         ]
       },
@@ -658,24 +650,49 @@
         "name": "量化打板",
         "stocks": [
           {
-            "name": "天融信",
-            "net_yi": 1.41
+            "name": "国光电器",
+            "net_yi": 0.99
           },
           {
-            "name": "华宏科技",
-            "net_yi": 0.75
-          },
-          {
-            "name": "启明星辰",
+            "name": "秦川机床",
             "net_yi": 0.74
           },
           {
-            "name": "东方嘉盛",
-            "net_yi": 0.5
+            "name": "神州信息",
+            "net_yi": 0.72
           },
           {
+            "name": "大金重工",
+            "net_yi": 0.66
+          },
+          {
+            "name": "华宏科技",
+            "net_yi": 0.62
+          }
+        ]
+      },
+      {
+        "name": "量化基金",
+        "stocks": [
+          {
             "name": "龙蟠科技",
-            "net_yi": 0.32
+            "net_yi": 1.3
+          },
+          {
+            "name": "华新精科",
+            "net_yi": 0.94
+          },
+          {
+            "name": "长进光子",
+            "net_yi": 0.34
+          },
+          {
+            "name": "永茂泰",
+            "net_yi": 0.29
+          },
+          {
+            "name": "新锐股份",
+            "net_yi": 0.27
           }
         ]
       }
