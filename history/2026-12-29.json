@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T07:55:23+08:00",
+  "updated_at": "2026-12-29T16:07:31+08:00",
   "data_date": "2026-12-29",
   "is_trading_day": true,
   "market_overview": {
@@ -21,35 +21,35 @@
   "commodities": {
     "brent": {
       "name": "布伦特原油",
-      "price": 88.19,
-      "pre_close": 88.2,
-      "change_pct": -0.02,
+      "price": 88.06,
+      "pre_close": 88.1,
+      "change_pct": -0.04,
       "high": 89.15,
-      "low": 88.06
+      "low": 87.69
     },
     "sc": {
       "name": "上海原油SC",
-      "price": 582.7,
-      "pre_close": 575.1,
-      "change_pct": 1.32,
-      "high": 579.0,
-      "low": 562.1
+      "price": 575.8,
+      "pre_close": 572.1,
+      "change_pct": 0.65,
+      "high": 582.7,
+      "low": 562.4
     },
     "gold_comex": {
       "name": "纽约金(COMEX)",
-      "price": 3628.89,
-      "pre_close": 3628.3,
-      "change_pct": 0.02,
-      "high": 3634.9,
-      "low": 3605.5
+      "price": 3575.45,
+      "pre_close": 3575.9,
+      "change_pct": -0.01,
+      "high": 3637.7,
+      "low": 3571.4
     },
     "silver_comex": {
       "name": "纽约银(COMEX)",
-      "price": 42.82,
-      "pre_close": 42.8,
-      "change_pct": 0.03,
-      "high": 42.88,
-      "low": 42.06
+      "price": 41.88,
+      "pre_close": 41.88,
+      "change_pct": 0.01,
+      "high": 43.16,
+      "low": 41.85
     }
   },
   "etfs": [
@@ -58,7 +58,7 @@
       "name": "沪深300ETF",
       "price": 3.988,
       "change_pct": 0.43,
-      "mkt_cap_yi": 2727.24,
+      "mkt_cap_yi": 2717.83,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -67,7 +67,7 @@
       "name": "中证500ETF",
       "price": 6.36,
       "change_pct": 0.08,
-      "mkt_cap_yi": 912.44,
+      "mkt_cap_yi": 913.0,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -85,7 +85,7 @@
       "name": "科创50ETF",
       "price": 1.289,
       "change_pct": 0.55,
-      "mkt_cap_yi": 1389.6,
+      "mkt_cap_yi": 1390.76,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -94,7 +94,7 @@
       "name": "中证红利ETF",
       "price": 1.567,
       "change_pct": -0.19,
-      "mkt_cap_yi": 121.95,
+      "mkt_cap_yi": 123.23,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -103,7 +103,7 @@
       "name": "券商ETF",
       "price": 0.459,
       "change_pct": 0.0,
-      "mkt_cap_yi": 317.4,
+      "mkt_cap_yi": 316.54,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     },
@@ -112,51 +112,51 @@
       "name": "恒生科技ETF",
       "price": 0.439,
       "change_pct": 0.46,
-      "mkt_cap_yi": 393.89,
+      "mkt_cap_yi": 393.84,
       "mkt_cap_change_1d": null,
       "mkt_cap_change_5d": null
     }
   ],
   "northbound": [
     {
-      "code": "601869",
-      "name": "长飞光纤",
-      "price": 223.0,
-      "change_pct": -0.78,
-      "market_cap": 906.1,
-      "net_buy": 5.03
+      "code": "002384",
+      "name": "东山精密",
+      "price": 67.09,
+      "change_pct": 4.23,
+      "market_cap": 930.1,
+      "net_buy": 5.27
     },
     {
-      "code": "688498",
-      "name": "源杰科技",
-      "price": 716.8,
-      "change_pct": 6.1,
-      "market_cap": 882.0,
-      "net_buy": 3.91
+      "code": "300308",
+      "name": "中际旭创",
+      "price": 382.32,
+      "change_pct": 3.6,
+      "market_cap": 4221.9,
+      "net_buy": 5.18
     },
     {
-      "code": "600487",
-      "name": "亨通光电",
-      "price": 35.15,
-      "change_pct": 0.63,
-      "market_cap": 862.5,
-      "net_buy": 3.56
+      "code": "601318",
+      "name": "中国平安",
+      "price": 55.33,
+      "change_pct": 0.42,
+      "market_cap": 5898.2,
+      "net_buy": 4.33
     },
     {
-      "code": "688256",
-      "name": "寒武纪",
-      "price": 841.47,
-      "change_pct": 0.18,
-      "market_cap": 5291.6,
-      "net_buy": 3.55
+      "code": "000725",
+      "name": "京东方Ａ",
+      "price": 4.17,
+      "change_pct": 1.71,
+      "market_cap": 1466.8,
+      "net_buy": 4.17
     },
     {
-      "code": "601006",
-      "name": "大秦铁路",
-      "price": 4.82,
-      "change_pct": -0.82,
-      "market_cap": 952.4,
-      "net_buy": 3.38
+      "code": "688041",
+      "name": "海光信息",
+      "price": 184.0,
+      "change_pct": 4.48,
+      "market_cap": 4275.8,
+      "net_buy": 3.49
     }
   ],
   "omo": {
@@ -479,7 +479,7 @@
     }
   ],
   "hotmoney": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "total_net_yi": 8.61,
     "entries": [
       {
