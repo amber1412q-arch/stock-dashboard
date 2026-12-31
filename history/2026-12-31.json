@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:49:40+08:00",
+  "updated_at": "2026-12-31T16:00:34+08:00",
   "data_date": "2026-12-31",
   "is_trading_day": true,
   "market_overview": {
@@ -21,10 +21,10 @@
   "commodities": {
     "brent": {
       "name": "布伦特原油",
-      "price": 90.07,
-      "pre_close": 90.05,
-      "change_pct": 0.02,
-      "high": 90.13,
+      "price": 90.05,
+      "pre_close": 90.04,
+      "change_pct": 0.01,
+      "high": 90.16,
       "low": 85.56
     },
     "sc": {
@@ -37,17 +37,17 @@
     },
     "gold_comex": {
       "name": "纽约金(COMEX)",
-      "price": 3590.69,
-      "pre_close": 3588.5,
+      "price": 3589.8,
+      "pre_close": 3587.8,
       "change_pct": 0.06,
       "high": 3606.0,
       "low": 3519.4
     },
     "silver_comex": {
       "name": "纽约银(COMEX)",
-      "price": 42.94,
-      "pre_close": 42.87,
-      "change_pct": 0.16,
+      "price": 42.86,
+      "pre_close": 42.78,
+      "change_pct": 0.18,
       "high": 43.48,
       "low": 40.29
     }
@@ -173,69 +173,69 @@
     "trade_date": "2026-12-30"
   },
   "sector_flow": {
-    "source": "fund_flow",
+    "source": "sw",
     "inflow_top5": [
       {
-        "name": "保险",
-        "change_pct": 2.4,
-        "net_flow": -5.14,
-        "leader": "中国平安"
+        "code": "801750",
+        "name": "计算机",
+        "change_pct": 6.18,
+        "index_val": 4232.36
       },
       {
-        "name": "小金属",
-        "change_pct": 3.1,
-        "net_flow": -6.42,
-        "leader": "盛龙股份"
+        "code": "801050",
+        "name": "有色金属",
+        "change_pct": 4.26,
+        "index_val": 6206.68
       },
       {
-        "name": "医疗服务",
-        "change_pct": 1.2,
-        "net_flow": -14.22,
-        "leader": "药康生物"
+        "code": "801880",
+        "name": "汽车",
+        "change_pct": 2.56,
+        "index_val": 5853.79
       },
       {
-        "name": "计算机设备",
-        "change_pct": 2.7,
-        "net_flow": -28.85,
-        "leader": "同有科技"
+        "code": "801760",
+        "name": "传媒",
+        "change_pct": 2.54,
+        "index_val": 604.87
       },
       {
-        "name": "软件开发",
-        "change_pct": 7.7,
-        "net_flow": -71.66,
-        "leader": "众诚科技"
+        "code": "801740",
+        "name": "国防军工",
+        "change_pct": 2.43,
+        "index_val": 1414.13
       }
     ],
     "outflow_top5": [
       {
-        "name": "物业管理",
-        "change_pct": -6.3,
-        "net_flow": -2.0,
-        "leader": "粤宏远A"
+        "code": "801780",
+        "name": "银行",
+        "change_pct": -1.65,
+        "index_val": 4531.55
       },
       {
-        "name": "两轮车",
-        "change_pct": -1.7,
-        "net_flow": -1.0,
-        "leader": "深中华A"
+        "code": "801120",
+        "name": "食品饮料",
+        "change_pct": 0.17,
+        "index_val": 15680.12
       },
       {
-        "name": "食品加工制造",
-        "change_pct": -3.8,
-        "net_flow": -0.88,
-        "leader": "好想你"
+        "code": "801160",
+        "name": "公用事业",
+        "change_pct": 0.22,
+        "index_val": 2364.0
       },
       {
-        "name": "小家电",
-        "change_pct": -4.5,
-        "net_flow": -0.56,
-        "leader": "倍轻松"
+        "code": "801110",
+        "name": "家用电器",
+        "change_pct": 0.26,
+        "index_val": 8904.78
       },
       {
-        "name": "医药商业",
-        "change_pct": -3.0,
-        "net_flow": -0.25,
-        "leader": "润达医疗"
+        "code": "801950",
+        "name": "煤炭",
+        "change_pct": 0.33,
+        "index_val": 3317.52
       }
     ]
   },
@@ -274,14 +274,6 @@
     }
   },
   "top_10day_gainers": [
-    {
-      "code": "688435",
-      "name": "英方软件",
-      "price": 45.6,
-      "today_chg": 20,
-      "turnover": 334436160,
-      "ret_10d": 85.37
-    },
     {
       "code": "000888",
       "name": "峨眉山Ａ",
@@ -323,6 +315,14 @@
       "ret_10d": 59.35
     },
     {
+      "code": "688435",
+      "name": "英方软件",
+      "price": 45.6,
+      "today_chg": 20,
+      "turnover": 334436160,
+      "ret_10d": 59.26
+    },
+    {
       "code": "688561",
       "name": "奇安信-U",
       "price": 47.45,
@@ -339,20 +339,20 @@
       "ret_10d": 50.43
     },
     {
+      "code": "301053",
+      "name": "远信工业",
+      "price": 26.3,
+      "today_chg": -7.459536,
+      "turnover": 493832180,
+      "ret_10d": 50.05
+    },
+    {
       "code": "300674",
       "name": "宇信科技",
       "price": 24.4,
       "today_chg": 6.78337,
       "turnover": 4029067100,
       "ret_10d": 48.69
-    },
-    {
-      "code": "688023",
-      "name": "安恒信息",
-      "price": 72.6,
-      "today_chg": 19.035908,
-      "turnover": 1246623040,
-      "ret_10d": 48.16
     }
   ],
   "chip_concentration": [
